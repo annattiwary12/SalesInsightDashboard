@@ -279,8 +279,9 @@ For issues, questions, or suggestions:
 
 ---
 
-**Built with ❤️ using modern web technologies**
-"# SalesInsightDashboard" 
-<img width="466" height="535" alt="image" src="https://github.com/user-attachments/assets/2c9af276-93b5-4fcb-95d8-658f6aaf85b2" />
 
+ 
+<img width="466" height="535" alt="image" src="https://github.com/user-attachments/assets/2c9af276-93b5-4fcb-95d8-658f6aaf85b2" />
+**Built with ❤️ using modern web technologies**
+"# SalesInsightDashboard"
 
