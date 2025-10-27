@@ -49,11 +49,7 @@ The Sales Insight Dashboard provides real-time analytics and performance trackin
 - **PostgreSQL** - Relational database (via Neon)
 - **Drizzle ORM** - Type-safe database toolkit
 
-### Development Tools
-- **Vite** - Fast build tool and dev server
-- **Faker.js** - Realistic dummy data generation
-- **Drizzle Kit** - Database migrations
-- **TypeScript** - Static type checking
+
 
 ## 📊 Data Model
 
@@ -228,28 +224,7 @@ Run tests using Playwright-based testing suite (configured in the project).
 
 ## 📦 Deployment
 
-### Replit Deployment (Recommended)
-1. Click the "Deploy" button in Replit
-2. The application will be automatically deployed with both frontend and backend
-3. Access your live dashboard at the provided `.replit.app` URL
 
-### Alternative Deployment Options
-
-#### Vercel (Frontend)
-1. Connect your GitHub repository to Vercel
-2. Configure build settings:
-   - Build Command: `npm run build`
-   - Output Directory: `dist`
-3. Add environment variables for API endpoint
-
-#### Render/Railway (Backend)
-1. Create a new Web Service
-2. Connect your repository
-3. Configure:
-   - Build Command: `npm install`
-   - Start Command: `npm start`
-4. Add PostgreSQL database addon
-5. Set environment variables (DATABASE_URL, etc.)
 
 ## 🤝 Contributing
 
